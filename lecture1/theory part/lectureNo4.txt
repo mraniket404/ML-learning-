@@ -17,7 +17,6 @@ data with curiosity before building any models
 or doing fancy transformations 
 
 
-
 EDA steps
 
 1. viewing the Data 
