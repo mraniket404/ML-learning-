@@ -12,7 +12,7 @@ Artificial Intelligance :
     exmaple:
             playing chess like human (AI)
             talking to Alexa (AI)
-            driving car on it Own
+            driving car on it Owns
 
 machine learning:
     ml is a subset of AI - this is where machine learns from data 
